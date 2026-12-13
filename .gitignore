@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+.DS_Store
+books/*/build/
+books/*/incoming/.gen/
+books/*/dist/*.epub
+
+# Keep local book projects and generated reviews out of public commits.
+/books/*
+!/books/hazel-shares-her-garden/
+/books/*/review/
+/books/*/incoming/
+/books/*/versions/

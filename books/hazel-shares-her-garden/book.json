@@ -1,0 +1,304 @@
+{
+  "title": "Hazel Shares Her Garden",
+  "subtitle": "",
+  "author": "Sam L.",
+  "illustrator": "",
+  "description": "A shy hedgehog named Hazel learns to share her garden with a noisy crow.",
+  "language": "en",
+  "identifier": "urn:uuid:dc122608-cb49-47fd-89f4-baa8cb1353fa",
+  "reading_level": "early-reader",
+  "target_pages": 10,
+  "round": 6,
+  "layout": {
+    "text_background": "transparent",
+    "text_shadow": "strong",
+    "viewport": {
+      "width": 1600,
+      "height": 1200
+    },
+    "spread": "none"
+  },
+  "style": {
+    "art_style": "Soft watercolor and colored pencil picture-book art on warm textured paper",
+    "image_prompt_prefix": "Children's picture-book illustration in soft watercolor and colored pencil on warm textured paper, cozy sunlit garden palette (#8B634B, #7FA37C, #D86C5C, #F2C96B, #34435E, #CFE4EE), gentle morning light, simple uncluttered backgrounds.",
+    "palette": [
+      "#8B634B",
+      "#7FA37C",
+      "#D86C5C",
+      "#F2C96B",
+      "#34435E",
+      "#CFE4EE"
+    ],
+    "font": {
+      "family": "Andika",
+      "files": [
+        "Andika-Regular.ttf",
+        "Andika-Bold.ttf"
+      ]
+    }
+  },
+  "image_gen": {
+    "provider": "openai",
+    "model": "gpt-image-2",
+    "quality": "medium"
+  },
+  "phonics": {
+    "focus": [
+      "short a",
+      "short i",
+      "short o"
+    ],
+    "sight_words": [
+      "the",
+      "and",
+      "can",
+      "in",
+      "she",
+      "with"
+    ],
+    "extra_allowed": [
+      "berries",
+      "calm",
+      "caw",
+      "cozy",
+      "crow",
+      "curls",
+      "garden",
+      "gate",
+      "has",
+      "holds",
+      "loud",
+      "oh",
+      "quiet",
+      "safe",
+      "says",
+      "sees",
+      "smile",
+      "smiles",
+      "soil",
+      "sweet",
+      "tight"
+    ]
+  },
+  "characters": [
+    {
+      "id": "hazel",
+      "name": "Hazel",
+      "species": "hedgehog",
+      "sheet": "bible/characters/hazel.md",
+      "locked_traits": [
+        "warm brown quills with soft cream face and belly",
+        "tiny knitted sage-green scarf",
+        "small round wicker basket on her arm"
+      ],
+      "visual_prompt": "a small round hedgehog with soft warm-brown quills, a cream belly and face, dark button eyes, a tiny knitted sage-green scarf wrapped neatly around her neck, and a small round wicker basket on her arm.",
+      "reference_images": [
+        "art/characters/hazel-ref-r01-1.png",
+        "art/characters/hazel-ref-r01-2.png"
+      ]
+    },
+    {
+      "id": "kip",
+      "name": "Kip",
+      "species": "crow",
+      "sheet": "bible/characters/kip.md",
+      "locked_traits": [
+        "glossy blue-black indigo feathers",
+        "bright golden-yellow beak",
+        "one bouncy ruffled tuft of feathers on top of his head"
+      ],
+      "visual_prompt": "a plump friendly crow with glossy blue-black feathers, a bright golden-yellow beak, bright round eyes, and one bouncy ruffled tuft of feathers sticking up on top of his head.",
+      "reference_images": [
+        "art/characters/kip-ref-r01-1.png",
+        "art/characters/kip-ref-r01-2.png"
+      ]
+    }
+  ],
+  "cover": {
+    "image": "art/pages/cover-r01-1.png",
+    "image_source": "gemini",
+    "alt": "Hazel the hedgehog stands by her garden gate while Kip the crow perches on the fence post.",
+    "illustration_brief": "Hazel stands by her wooden garden gate with her wicker basket while Kip perches happily on the fence post nearby; sunny morning garden with red berries and flowers; calm light sky at top for title.",
+    "characters": [
+      "hazel",
+      "kip"
+    ],
+    "title_overlay": true
+  },
+  "pages": [
+    {
+      "n": 1,
+      "text": "Hazel has a small garden. It is calm and still.",
+      "image": "art/pages/p01-r01-1.png",
+      "image_source": "gemini",
+      "characters": [
+        "hazel"
+      ],
+      "text_position": "bottom",
+      "status": "approved",
+      "illustration_brief": "Hazel walks slowly along a neat dirt path in her sunny fenced garden, admiring rows of green leaves and red berries; soft morning light, calm light grass at the bottom.",
+      "alt": "Hazel the hedgehog walks along a sunny path in her quiet garden."
+    },
+    {
+      "n": 2,
+      "text": "She digs and pats the soil. 'My quiet garden!' says Hazel.",
+      "image": "art/pages/p02-r01-1.png",
+      "image_source": "gemini",
+      "characters": [
+        "hazel"
+      ],
+      "text_position": "top",
+      "status": "approved",
+      "illustration_brief": "Hazel kneels happily beside a tidy bed of little sprouts, patting the warm brown soil with her tiny paws; calm light morning sky at the top.",
+      "alt": "Hazel kneels by a tidy flower bed and pats the soil."
+    },
+    {
+      "n": 3,
+      "text": "Flap, flap! A big crow lands on the gate. 'Caw! Caw!'",
+      "characters": [
+        "hazel",
+        "kip"
+      ],
+      "text_position": "top",
+      "status": "approved",
+      "illustration_brief": "Kip swoops down with wings spread and lands on the wooden garden gate with his beak wide open cawing; Hazel looks up in surprise from her flower bed; calm light sky at the top.",
+      "alt": "Kip the crow lands on the wooden gate and caws while Hazel looks up in surprise.",
+      "image": "art/pages/p03-r01-1.png",
+      "image_source": "chatgpt",
+      "last_prompt": "Illustrate a new moment in the same children's book. Use the first two sheets for exact character design and third image for matching garden, watercolor technique, palette, pencil lines and paper edges. One landscape 4:3 scene. Leave the entire TOP QUARTER empty pale blue sky wash on warm cream paper, both characters fully below it. No words, letters or numbers. Exactly one Hazel with her sage knitted scarf and small round wicker basket, exactly one Kip with indigo tuft and golden beak. Wide view just before the reference scene. On the left Kip swoops down with both wings widely spread and feet outstretched just touching the top rail of a low wooden garden gate, beak wide open cawing. On the right Hazel standing in a flowerbed turns to look UP at him in surprise, tiny O mouth and basket on arm."
+    },
+    {
+      "n": 4,
+      "text": "The crow is Kip. He is so loud! Hazel curls up tight.",
+      "image": "art/pages/p04-r01-1.png",
+      "image_source": "gemini",
+      "characters": [
+        "hazel",
+        "kip"
+      ],
+      "text_position": "bottom",
+      "status": "approved",
+      "illustration_brief": "Kip hops cheerfully along the top of the wooden fence calling out, while shy Hazel curls into a round ball of quills beside a leafy bush; calm light grass at the bottom.",
+      "alt": "Kip hops along the fence calling out while Hazel curls up beside a bush."
+    },
+    {
+      "n": 5,
+      "text": "Kip hops in the grass. 'Caw! Caw!' 'Oh no! My quiet garden!'",
+      "characters": [
+        "hazel",
+        "kip"
+      ],
+      "text_position": "top",
+      "status": "approved",
+      "illustration_brief": "Kip hops playfully across the sunlit grass with his beak open, while Hazel peeks nervously from behind a big leafy plant clutching her basket; calm light sky at the top.",
+      "alt": "Kip hops across the grass while Hazel peeks out from behind a leafy plant.",
+      "image": "art/pages/p05-r01-1.png",
+      "image_source": "chatgpt",
+      "last_prompt": "Illustrate a new moment in the same children's book. Use the first two sheets for exact character design and third image for matching garden, watercolor technique, palette, pencil lines and paper edges. One landscape 4:3 scene. Leave the entire TOP QUARTER empty pale blue sky wash on warm cream paper, both characters fully below it. No words, letters or numbers. Exactly one Hazel with her sage knitted scarf and small round wicker basket, exactly one Kip with indigo tuft and golden beak. Kip is off the fence now, mid-hop just above the sunlit grass at left center, feet lifted, a tiny shadow underneath, beak open calling cheerfully. On the right shy Hazel peeks nervously out from behind big broad green leaves, hugging her wicker basket close. Low wooden garden fence in background."
+    },
+    {
+      "n": 6,
+      "text": "Hazel sees fat bugs on her berries. She is sad.",
+      "image": "art/pages/p06-r01-1.png",
+      "image_source": "gemini",
+      "characters": [
+        "hazel",
+        "kip"
+      ],
+      "text_position": "bottom",
+      "status": "approved",
+      "illustration_brief": "Hazel looks sadly at a berry bush where several tiny garden bugs sit on the leaves and red berries; Kip watches closely from the fence post behind her; calm light ground at the bottom.",
+      "alt": "Hazel looks sadly at tiny bugs on her red berry bush while Kip watches from the fence."
+    },
+    {
+      "n": 7,
+      "text": "Kip sees the bugs too. He flaps and calls, 'Caw! Caw!'",
+      "image": "art/pages/p07-r01-1.png",
+      "image_source": "gemini",
+      "characters": [
+        "hazel",
+        "kip"
+      ],
+      "text_position": "top",
+      "status": "approved",
+      "illustration_brief": "Kip swoops gently over the berry bush, flapping his indigo wings and giving a bright cheerful caw to shoo the tiny bugs away; Hazel watches in wonder; calm light sky at the top.",
+      "alt": "Kip flaps his wings over the berry bush and caws to shoo the bugs away."
+    },
+    {
+      "n": 8,
+      "text_size_px": 48,
+      "text": "Off go the bugs! The red berries are safe. Hazel smiles big.",
+      "image": "art/pages/p08-r01-1.png",
+      "image_source": "gemini",
+      "characters": [
+        "hazel",
+        "kip"
+      ],
+      "text_position": "bottom",
+      "status": "approved",
+      "illustration_brief": "The tiny bugs flutter off into the air above the fence; the red berry bush looks bright and clean; Hazel stands with a warm smile looking up at Kip; calm light grass at the bottom.",
+      "alt": "The bugs fly away and Hazel smiles up at Kip beside the clean berry bush."
+    },
+    {
+      "n": 9,
+      "text": "Hazel picks sweet berries. She holds out a cup for Kip.",
+      "characters": [
+        "hazel",
+        "kip"
+      ],
+      "text_position": "top",
+      "status": "approved",
+      "illustration_brief": "Hazel holds out a small leaf cup full of bright red berries toward Kip, who tilts his head happily beside her on the garden path; calm light sky at the top.",
+      "alt": "Hazel offers a small cup of red berries to Kip on the garden path.",
+      "image": "art/pages/p09-r01-1.png",
+      "image_source": "chatgpt",
+      "last_prompt": "Illustrate a new moment in the same children's book. Use the first two sheets for exact character design and third image for matching garden, watercolor technique, palette, pencil lines and paper edges. One landscape 4:3 scene. Leave the entire TOP QUARTER empty pale blue sky wash on warm cream paper, both characters fully below it. No words, letters or numbers. Exactly one Hazel with her sage knitted scarf and small round wicker basket, exactly one Kip with indigo tuft and golden beak. On a sunny garden dirt path between berry bushes, standing Hazel on left smiles and holds out a little folded green LEAF CUP brimming with bright red raspberries toward Kip on right, who tilts his head happily looking at the gift. Basket on her other arm. Make the offering the focal point. No bench."
+    },
+    {
+      "n": 10,
+      "text": "Kip and Hazel sit in the sun. 'Our cozy garden!' they smile.",
+      "image": "art/pages/p10-r01-1.png",
+      "image_source": "gemini",
+      "characters": [
+        "hazel",
+        "kip"
+      ],
+      "text_position": "bottom",
+      "status": "approved",
+      "illustration_brief": "Hazel and Kip sit side by side on a sunny wooden bench in the blooming garden, sharing red berries from Hazel's wicker basket in warm golden light; calm light grass at the bottom.",
+      "alt": "Hazel and Kip sit side by side in the sunny garden sharing red berries."
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "started": "2026-12-12T11:14:08",
+      "note": "created"
+    },
+    {
+      "round": 2,
+      "started": "2026-12-12T11:59:31",
+      "note": "Credit Sam L. as author and check text backgrounds in preview and EPUB"
+    },
+    {
+      "round": 3,
+      "started": "2026-12-12T12:00:19",
+      "note": "Remove white text boxes and preview dark brown lettering with a light shadow"
+    },
+    {
+      "round": 4,
+      "started": "2026-12-12T12:02:44",
+      "note": "Strengthen the cream shadow for readability over darker artwork"
+    },
+    {
+      "round": 5,
+      "started": "2026-12-12T12:05:28",
+      "note": "Fit page 8 text below Hazel's feet after EPUB rendering check"
+    },
+    {
+      "round": 6,
+      "started": "2026-12-12T12:05:41",
+      "note": "release v1"
+    }
+  ]
+}

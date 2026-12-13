@@ -1,0 +1,42 @@
+{
+  "title": "",
+  "subtitle": "",
+  "author": "",
+  "illustrator": "",
+  "description": "",
+  "language": "en",
+  "identifier": "",
+  "reading_level": "early-reader",
+  "target_pages": 12,
+  "round": 1,
+  "workflow": {},
+  "layout": {
+    "viewport": { "width": 1600, "height": 1200 },
+    "spread": "none"
+  },
+  "style": {
+    "art_style": "",
+    "image_prompt_prefix": "",
+    "palette": [],
+    "font": { "family": "Andika", "files": ["Andika-Regular.ttf", "Andika-Bold.ttf"] }
+  },
+  "image_gen": {
+    "provider": "openai",
+    "model": "gpt-image-2",
+    "quality": "medium"
+  },
+  "phonics": {
+    "focus": [],
+    "sight_words": [],
+    "extra_allowed": []
+  },
+  "characters": [],
+  "cover": {
+    "image": "",
+    "alt": "",
+    "illustration_brief": "",
+    "characters": [],
+    "title_overlay": true
+  },
+  "pages": []
+}

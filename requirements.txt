@@ -1,0 +1,2 @@
+# Core scripts use only the Python standard library. These are optional helpers.
+pillow>=10.1      # placeholder images and `epub --compress` (macOS `sips` also works for --compress)
